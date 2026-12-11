@@ -1,0 +1,2 @@
+SET colors red
+SET set 7
