@@ -21,7 +21,6 @@ void LfuCache::FreqList::unlink(Node* n) {
 LfuCache::LfuCache(int capacity) : capacity_(capacity > 0 ? capacity : 0) {}
 
 LfuCache::~LfuCache() {
-    // Узлы принадлежат спискам частот: удаляем все списки целиком.
     for (int f = 1; buckets_.size() > 0; f++) {
         FreqList** list = buckets_.get(f);
         if (!list) continue;

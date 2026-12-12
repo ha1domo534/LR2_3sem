@@ -11,7 +11,7 @@ public:
     LfuCache& operator=(const LfuCache&) = delete;
 
     void set(long long key, long long value);
-    long long get(long long key);   // -1, если ключа нет
+    long long get(long long key);   
     int size() const;
     int capacity() const;
 
@@ -24,7 +24,6 @@ private:
         Node* next;
     };
 
-    // Двусвязный список узлов одной частоты.
     struct FreqList {
         Node* head = nullptr;
         Node* tail = nullptr;
@@ -33,7 +32,7 @@ private:
         void unlink(Node* n);
     };
 
-    void touch(Node* n);              // увеличить частоту узла
+    void touch(Node* n);              
     FreqList* listFor(int freq);
 
     int capacity_;

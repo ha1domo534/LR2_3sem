@@ -1,4 +1,3 @@
-
 #include "hashset.h"
 
 #include <cctype>

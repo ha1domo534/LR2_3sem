@@ -1,4 +1,3 @@
-
 #include "array.h"
 #include "hash_tables.h"
 

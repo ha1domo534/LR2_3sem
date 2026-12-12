@@ -1,5 +1,3 @@
-
-
 #include "lfu_cache.h"
 
 #include <iostream>

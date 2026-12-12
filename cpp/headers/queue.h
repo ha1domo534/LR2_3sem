@@ -24,7 +24,6 @@ public:
     int size();
     void print();
 
-    // Добавлено в ЛР2
     bool empty() const;
     std::string front() const;
     std::string popValue();
